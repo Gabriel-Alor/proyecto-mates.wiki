@@ -1,0 +1,1 @@
+Esto es una barra lateral podemos añadir texto codigo comentarios lo que queramos
